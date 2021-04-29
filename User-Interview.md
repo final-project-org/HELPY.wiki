@@ -58,13 +58,17 @@ _Krystyna_
 - as a user I want to make an account to access the app (Sign-up, Log-in )
 
 - as a user I want to log-out 
+
 - as a user I want to post kind of help that I need 
 
-- as a user I want to search for  who/when/where/which help needed 
+- as a user I want to search for who/when/where/which help needed 
 
 - as a user I want to be able to modify my post
 
 - as a user I want to be able to delete my post
+
+
+
 
 
 
