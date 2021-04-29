@@ -67,7 +67,48 @@ _Krystyna_
 
 - as a user I want to be able to delete my post
 
+_Houcine_
 
+1. Can you summarize the App to me in just a few sentences?
+- The App is to help vulnerable people who cannot go out and do their shopping/groceries for any reason to find volunteers who are willing to do it for them.     
+2. Who are the target users?
+- Vulnerable citizen: Old people, people with limited mobility, sick people, people in quarantine, busy people, and Maybe lazy people! 
+3. What’s the real deadline?
+- June 1st? 
+4. What risks are there with the app build?
+- insufficient time, expertise, and experience
+5. What’s the budget?
+- Not relevant
+6. Who are the key Stakeholders?
+- The whole team members 
+7. What does success look like at each stage of the process?
+- Release a working MVP by June 1st 
+8. What are the business objectives for the app?
+- The App is for non-profit purposes
+9. Who will the app compete with?
+- The App will compete with the actual startups/businesses which are providing delivery services for groceries. As the app will be for non-profit purposes, it will be disruptive for these companies. 
+10. What design considerations/constraints does the Mobile App have to work within?
+- We should consider in the design that a big number of users are old people (maybe 65+) and people with limited mobility. 
+11. Is there scope to have multiple releases?
+- Not until June 1st. Later, extra functionalities and version might be considered
+12. What is the backlog of functions for the app?
+- To be discussed 
+13. What are the underlying assumptions?
+- We will have enough motivated volunteers 
+14. How is it going to be hosted?
+- ? Apple Store? Google? 
+15. What are the data points that your client will need to get from the app?
+- ? 
+16. What is the monetization strategy for the app?
+- The App is for non-profit purposes. The users will be free to tip the volunteers (no obligation) 
+17. How will they buy?
+?
+18. Are there other apps that the client likes that can be used as inspiration for how this new app should look?
+?
+19. How is the app going to be found when it’s ready to go live?
+- Apple? Google? HYF? Social media? 
+20. What about post launch? What’s the ongoing plan to learn & improve?
+- This will strongly depend on the team, ownership? 
 
 
 
