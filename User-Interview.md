@@ -145,7 +145,7 @@ _Houcine_
 - close my account 
 - update or delete my help if someone already helped me
 
-1- As a user(Volunteers) I want to :
+2- As a user(Volunteer) I want to :
 - open the home page and see all the information about the app
 - create the help that I want to give even if there is no vulnerable
 - create an account to access the app
