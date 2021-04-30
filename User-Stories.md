@@ -18,6 +18,7 @@
 * As a user `needer`, I want to ask for help.
 * As a user `needer`, I want to mention the time and the type of help I need.
 * As a user I want to be able to modify or delete my post.
+* As a user `helper` I want to notify `needer` if for some reason I wasn't able to attend the shopping that I already confirmed
 
 ## Should-Haves
 
@@ -36,4 +37,6 @@
 * As a user `helper`, I want to be able to collect charity for `needers`.
 * As a user I want to share my posts on social media.
 * As a user I want to count the number of hours I have been in service as a `helper`.
+* As a user `needer` I want to ask the `helper` to do other works like gardening, cleaning, cooking and so on.
+* As a user `helper` I want to add my skills so the `needer` will know for which kind of work they can ask me.
 
