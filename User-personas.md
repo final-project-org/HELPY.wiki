@@ -2,6 +2,7 @@
   - Different age 
   - Different social status
   - Proactive people 
+  - Sociable 
 
 ![Volunteer](https://assets.justinmind.com/wp-content/uploads/2019/02/minimalist-15-user-persona-templates-examples-justinmind.png)
 
