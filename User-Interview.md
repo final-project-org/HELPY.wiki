@@ -135,6 +135,23 @@ _Houcine_
 *  to see others users's picture
 
 ---
+**Burak** 
+
+1- As a user(Vulnerable) I want to :
+- open the home page and see all the information about the app
+- create the help that I need even if there is no volunteer
+- create an account to access the app
+- add my picture to my profile
+- close my account 
+- update or delete my help if someone already helped me
+
+1- As a user(Volunteers) I want to :
+- open the home page and see all the information about the app
+- create the help that I want to give even if there is no vulnerable
+- create an account to access the app
+- add my picture to my profile
+- close my account 
+- update or delete my help if I am not available anymore
 
 
 
