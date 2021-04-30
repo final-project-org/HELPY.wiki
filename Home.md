@@ -1,8 +1,9 @@
-Welcome to the fp-11-12-1 wiki!
+Welcome to the fp-11-12-1 project wiki!
 
 all information about the project goes here...
-## Project Name
+## Project Name: Helpy
 ## Project Description
+The App is to help vulnerable people who cannot go out and do their shopping/groceries for any reason to find volunteers who are willing to do it for them.
 
 ## Team members
 
