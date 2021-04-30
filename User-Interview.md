@@ -143,6 +143,7 @@ _Houcine_
 - create an account to access the app
 - add my picture to my profile
 - close my account 
+- some privacy (do not show my profile to that person unless we talking to a volunteer) 
 - update or delete my help if someone already helped me
 
 2- As a user(Volunteer) I want to :
@@ -151,6 +152,7 @@ _Houcine_
 - create an account to access the app
 - add my picture to my profile
 - close my account 
+- some privacy (do not show my profile to that person unless we talking to a vulnerable) 
 - update or delete my help if I am not available anymore
 
 
