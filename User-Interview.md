@@ -111,6 +111,30 @@ _Houcine_
 - This will strongly depend on the team, ownership? 
 
 
+---
+**Raoul** 
+
+1- As a needer i want : 
+
+*  to be able to reach to the landing page
+*  to able to log-in / log-out
+*  to create my profile ( update it and delete it at any time )
+*  to upload a picture
+*  to see others users's profile
+*  to see others users's picture
+*  to be clear on what i need help for 
+
+2- As a helper i want : 
+
+*  to be able to reach to the landing page
+*  to able to log-in / log-out
+*  to create my profile ( be clear on how i can help)
+* to be able to update it and delete it at any time
+*  to upload a picture
+*  to see others users's profile( needers and helpers as well)
+*  to see others users's picture
+
+
 
 
 
