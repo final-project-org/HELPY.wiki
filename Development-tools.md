@@ -11,11 +11,10 @@ Here are the technologies that will probably be use for our project:
 * JavaScript
 * React 
 * Vanilla Javascript
-* Vue Js
 * ejs
 
 ### Back-End
-* Node.js / PHP
+* Node.js 
 * Express 
 * SQlite3
 * MongoDB
