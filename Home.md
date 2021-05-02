@@ -3,7 +3,11 @@ Welcome to the fp-11-12-1 project wiki!
 all information about the project goes here...
 ## Project Name: Helpy
 ## Project Description
-The App is to help vulnerable people who cannot go out and do their shopping/groceries for any reason to find volunteers who are willing to do it for them.
+
+You might think that going to do your groceries or shopping is easy and fun, but this task is a wish for many people. Vulnerable people such as old people, people with limited movement, sick people... are struggling every time to find someone to help them with this task. Moreover, the COVID-19 pandemic deepens this issue because of the many restrictions that are imposed on us.
+There is a crucial need to develop an app to help these people to find volunteers easier to help do their groceries and deliver them to their addresses. At the same time motivate volunteers to connect and provide this service for free.
+The App will be an intermediate or a link to connect vulnerable people who need to do their groceries with volunteers who are willing to help.
+You might be a volunteer today, but someone who needs volunteers tomorrow!
 
 ## Team members
 
