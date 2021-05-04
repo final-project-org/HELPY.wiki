@@ -16,7 +16,7 @@
 * As a user, I want to get confirmation from the `needer` that he/she accept my help.
 ---
 # Needer
-* As a user, I want to see who/when/where/which can help.
+* As a user, I want to see who/when can help.
 * As a user, I want to notify the person that I need help.
 * As a user, I want to get confirmation from the `helper` that he/she will help.
 ---
