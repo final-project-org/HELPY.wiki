@@ -4,9 +4,8 @@
 > these are necessary for basic usability.
 
 * As a user, I want to see the landing page and all information about the app services before deciding to join it.
-* As a user, I want to register myself to join the app.
-* * I want to be able to select user type (helper or needer).
 * As a user, I want to log in/sign up to the app.
+* As a user, I want to be able to select user type (helper or needer).
 * As a user, I want to be able to update or delete my profile.
 * As a user, I want to be able to upload my profile picture.
 * As a user, I want to be able to see other users' profiles.
