@@ -8,7 +8,6 @@
 * As a user, I want to be able to select user type (helper or needer).
 * As a user, I want to be able to upload my profile picture.
 * As a user, I want to be able to see other users' profiles.
-* As a user `helper`, I want to add my date/time visible to people who need help.
 * As a user `helper`, I want to see who/when/where/which needs help.
 * As a user `helper`, I want to notify the person that I am going to help.
 * As a user `helper`, I want to get confirmation from the `needer` that he/she accept my help.
