@@ -7,7 +7,6 @@
 * As a user, I want to log in/sign up to the app.
 * As a user, I want to be able to select user type (helper or needer).
 * As a user, I want to be able to upload my profile picture.
-* As a user, I want to be able to see other users' profiles.
 * As a user I want to be able to modify or delete my post.
 ---
 # Helper
