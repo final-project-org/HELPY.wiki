@@ -8,12 +8,12 @@
 * As a user, I want to be able to select user type (helper or needer).
 * As a user, I want to be able to upload my profile picture.
 * As a user, I want to be able to see other users' profiles.
+* As a user I want to be able to modify or delete my post.
 * As a user `helper`, I want to see who/when/where/which needs help.
 * As a user `helper`, I want to notify the person that I am going to help.
 * As a user `helper`, I want to get confirmation from the `needer` that he/she accept my help.
 * As a user `needer`, I want to ask for help.
 * As a user `needer`, I want to mention the time/date and the type of help I need.
-* As a user I want to be able to modify or delete my post.
 * As a user `helper` I want to notify `needer` if for some reason I wasn't able to attend the shopping that I already confirmed.
 * As a user I want to log out of my account.
  
