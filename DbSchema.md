@@ -3,8 +3,6 @@
 # For the user we can use this template
 
 ```json
-
-
 {
 	"_id": "ObjectId",
 	"name": {
