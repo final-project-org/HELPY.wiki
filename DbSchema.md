@@ -22,6 +22,7 @@
 ```
 # For creating help(who wants to help) we can use this template
 
+```json
 {
 	"_id": "ObjectId",
 	"category": "shop",
@@ -55,9 +56,10 @@
 		"availableSlot": ["anytime", "08.00-12.00"]
 	}]
 }
-
+```
 # For creating help(who needs to help) we can use this template
 
+```json
 {
 	"_id": "ObjectId",
 	"category": "shop",
@@ -91,3 +93,4 @@
 		"availableSlot": ["anytime", "08.00-12.00"]
 	}]
 }
+```
