@@ -20,7 +20,7 @@
 	}
 }
 ```
-# For creating help(who wants to help) we can use this template
+# For creating help(who wants to help or needs to help) we can use this template
 
 ```json
 {
@@ -41,42 +41,5 @@
 	"description": "String",
 	"availableSlot": ["anytime", "08.00-12.00"],
 	"category": "shop"
-}
-```
-# For creating help(who needs to help) we can use this template
-
-```json
-{
-	"_id": "ObjectId",
-	"category": "shop",
-	"items": [{
-		"name": {
-			"first": "John",
-			"last": "Doe"
-		},
-		"email": "example@gmail.com",
-		"phone": "0455 55 55 55",
-		"address": {
-			"city": "Brussel",
-			"address": "example address",
-			"postcode": "3000"
-		},
-		"helpTitle": "Somebody help me about my daily shopping",
-		"availableSlot": ["anytime", "08.00-12.00"]
-	}, {
-		"name": {
-			"first": "John",
-			"last": "Doe"
-		},
-		"email": "example@gmail.com",
-		"phone": "0455 55 55 55",
-		"address": {
-			"city": "Brussel",
-			"address": "example address",
-			"postcode": "3000"
-		},
-		"helpTitle": "Somebody help me about my daily shopping second",
-		"availableSlot": ["anytime", "08.00-12.00"]
-	}]
 }
 ```
