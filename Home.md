@@ -1,6 +1,5 @@
 Welcome to the fp-11-12-1 project wiki!
 
-all information about the project goes here...
 
 ## Project Name: Helpy
 ## Project Description
