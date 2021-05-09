@@ -1,7 +1,9 @@
 Welcome to the fp-11-12-1 project wiki!
 
 
-## Project Name: Helpy
+## Project Name: `Helpy`
+ <img src="https://github.com/final-project-org/HELPY/blob/master/client/src/imageForRepo/logo.jpg" width="200px" style="float: right;" />
+
 ## Project Description
 
 You might think that going to do your groceries or shopping is easy and fun, but this task is a wish for many people. Vulnerable people such as old people, people with limited movement, sick people... are struggling every time to find someone to help them with this task. Moreover, the COVID-19 pandemic deepens this issue because of the many restrictions that are imposed on us.
