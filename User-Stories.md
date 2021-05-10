@@ -30,6 +30,7 @@
 * As a user, I want to be able to write a comment for others or my post.
 * As a user, I want to see who is active (available at the moment) from `helpers`.
 * As a user `needer`, I want to upload my shopping list that I need help with.
+* As a user, I want to be able to login/register using my google account.
 
 
 ## Could-Haves
