@@ -1,6 +1,6 @@
 1. Landing page
 * components
-   * header
+   * Navbar and Auth
    * logo
    * login button
    * main section
