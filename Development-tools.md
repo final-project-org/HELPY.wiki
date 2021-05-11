@@ -2,6 +2,7 @@ Here are the technologies that will probably be use for our project:
 
 ### UX/UI
 * Figma
+* Macromedia Fireworks
 
 ### Front-End
 
@@ -19,7 +20,7 @@ Here are the technologies that will probably be use for our project:
 * SQlite3
 * MongoDB
 * Postman 
-* ...
+* Nodemon
 
 ### Deployment
 * Heroku
