@@ -1,3 +1,11 @@
+1. A review of user stories and design flow.
+1. Comparing MongoDB and relational database.
+1. A discussion on how to store pictures uploaded by users.
+1. What are ristrictions for form validation.
+1. start working on front-end (landing page & login/ sign up form) and back-end (database connections, form validation)
+1. improve design.
+---
+### cards in the board
 1. Landing page
 * components
    * Navbar and Auth
@@ -7,17 +15,17 @@
    * services
    * footer
    * 
-1. Log in/sign up
+2. Log in/sign up
 * Login form
 * sign up form
   * upload picture to sign up
 * form validation `front-end`
 * validation `back-end`
 *
-1.  Landing page with 2 buttons (helper/needer)
+3.  Landing page with 2 buttons (helper/needer)
 * `I want to help` button.
 * `I need help` button.
 *
-1. Avatar/Profile pic
+4. Avatar/Profile pic
 * add picture uploaded in `sign up`
-1. Figma planning document
+5. Figma planning document
