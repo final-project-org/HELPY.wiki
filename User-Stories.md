@@ -11,8 +11,7 @@
 * As a user, I want to be able to upload my profile picture.
 * As a user, I want to be able to modify or delete my post.
 * As a user, I want to go back to home page from my profile.
-* As a user, I wnat to have easy access to services, contact and about pages from my profile page.
-* As a user, to have easy access to my cardsm I want to see my own created cards at first place of the list. 
+* As a user, I wnat to have easy access to services, contact and about pages from my profile page. 
 * As a user, I want to enter date and time to my card and make sure it is visible for others.
 * As a user, I want to be able to contact the project owners through social media as well as a contact form.
 * As a user, I want to enter my location (city, zipcode, street name, house number, box) and make it visible in my card for others.
@@ -38,6 +37,7 @@
 * As a user, I want to see who is active (available at the moment) from `helpers`.
 * As a user `needer`, I want to upload my shopping list that I need help with.
 * As a user, I want to be able to login/register using my google account.
+* As a user, to have easy access to my cardsm I want to see my own created cards at first place of the list.
 
 
 ## Could-Haves
