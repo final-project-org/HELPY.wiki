@@ -1,7 +1,7 @@
 1. A review of user stories and design flow.
 1. Comparing MongoDB and relational database.
 1. A discussion on how to store pictures uploaded by users.
-1. What are ristrictions for form validation.
+1. What are restrictions for form validation.
 1. start working on front-end (landing page & login/ sign up form) and back-end (database connections, form validation)
 1. improve design.
 ---
