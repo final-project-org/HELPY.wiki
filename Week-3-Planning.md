@@ -3,7 +3,7 @@
 1. A discussion on how to store pictures uploaded by users.
 1. What are restrictions for form validation.
 1. start working on front-end (landing page & login/ sign up form) and back-end (database connections, form validation)
-1. improve design.
+1. improve design and make it align with user stories.
 ---
 ### cards in the board
 1. Landing page
@@ -18,7 +18,6 @@
 2. Log in/sign up
 * Login form
 * sign up form
-  * upload picture to sign up
 * form validation `front-end`
 * validation `back-end`
 *
@@ -27,5 +26,5 @@
 * `I need help` button.
 *
 4. Avatar/Profile pic
-* add picture uploaded in `sign up`
+* add picture uploaded trough the `form`
 5. Figma planning document
