@@ -13,6 +13,10 @@ Here are the technologies that will probably be use for our project:
 * React 
 * Vanilla Javascript
 * ejs
+* React 
+* Axios 
+* Redux
+* Material-Ui
 
 ### Back-End
 * Node.js 
