@@ -1,0 +1,5 @@
+- [x] Add `card` with profile information
+- [x] Update/ Delete card.
+- [x] Add `date`, `time` and `location`.
+- [x] Add `send message`functionality.
+- [x] Add `reeply to message` functionality .
