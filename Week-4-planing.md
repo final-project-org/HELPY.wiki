@@ -7,4 +7,4 @@
 - [ ] Google & Fascebook login.
 - [ ] verify Email address.
 - [ ] Reset password.
-- [ ] Upload picture `frontedn`
+- [ ] Upload picture `frontend`
