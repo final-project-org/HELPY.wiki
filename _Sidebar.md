@@ -7,7 +7,7 @@
 - [Project constraints](https://github.com/final-project-org/HELPY/wiki/Project-constraints)
 - [Reading Materials](https://github.com/final-project-org/HELPY/wiki/Reading-Materials)
 - [Team Roles](https://github.com/final-project-org/HELPY/wiki/Team-Roles)
-- [Use Case Diagram](https://github.com/final-project-org/HELPY/wiki/Use-Case-Diagram)
+- [UML Diagrams](https://github.com/final-project-org/HELPY/wiki/UML-Diagrams)
 - [User Interview](https://github.com/final-project-org/HELPY/wiki/User-Interview)
 - [User Personas](https://github.com/final-project-org/HELPY/wiki/User-personas)
 - [User Stories](https://github.com/final-project-org/HELPY/wiki/User-Stories)
