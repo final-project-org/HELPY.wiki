@@ -28,3 +28,10 @@ Here are the technologies that will probably be use for our project:
 
 ### Deployment
 * Heroku
+
+### Documentation
+* Markdown
+* Github wiki
+* Github discussions board
+* Project board
+* Dia
