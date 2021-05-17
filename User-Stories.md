@@ -33,10 +33,14 @@
 
 >these will complete the user experience but are not necessary
 
+* As a user, I want to be able to login/register using my Google or Facebook account.
+* As a user, I want to be able to change my password after registering using Google or Facebook accounts. 
+* As a user, I want to be able to reset my password in case if I forget my password.
+* As a user, I want to verify my Email to get my account approved by app.
+* As a user, `admain of the app` I want to delete or update a user.
 * As a user, I want to be able to write a comment for others or my post.
 * As a user, I want to see who is active (available at the moment) from `helpers`.
 * As a user `needer`, I want to upload my shopping list that I need help with.
-* As a user, I want to be able to login/register using my google account.
 * As a user, to have easy access to my cardsm I want to see my own created cards at first place of the list.
 
 
