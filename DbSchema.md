@@ -5,18 +5,17 @@
 ```json
 {
 	"_id": "ObjectId",
-	"name": {
-		"first": "John",
-		"last": "Doe"
-	},
+	"name": "John Doe",
 	"email": "example@gmail.com",
 	"password": "password",
 	"phone": "0455 55 55 55",
-	"image": "image file",
+	"avatar": "image file",
+        "role": "0 or 1",
 	"address": {
 		"city": "Brussel",
-		"address": "example address",
-		"postcode": "3000"
+		"streetName": "example address",
+                 "box":"47",
+		"zipCode": "3000"
 	}
 }
 ```
@@ -25,17 +24,18 @@
 ```json
 {
 	"_id": "ObjectId",
-	"name": {
-		"first": "John",
-		"last": "Doe"
-	},
+	"name": "John Doe",
 	"email": "example@gmail.com",
+	"password": "password",
 	"phone": "0455 55 55 55",
+	"avatar": "image file",
+        "role": "0 or 1",
 	"address": {
 		"city": "Brussel",
-		"address": "example address",
-		"postcode": "3000"
-	},
+		"streetName": "example address",
+                 "box":"47",
+		"zipCode": "3000"
+	}
 	"wantsToHelp": "boolean",
 	"helpTitle": "I want go shopping for you",
 	"description": "String",
