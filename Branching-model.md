@@ -3,3 +3,4 @@
 * Navbar
 * UserApi
 * landing-page
+* AddingLoginAndRegister
