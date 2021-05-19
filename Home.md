@@ -15,7 +15,9 @@ You might be a volunteer today, but someone who needs volunteers tomorrow!
 
 ## [Link to Figma](https://www.figma.com/file/rQv6eRpGwRurdwSHzI4E03/Final-Project?node-id=0%3A1) 
 ## Team members
+
 <img src="https://github.com/final-project-org/HELPY/blob/master/client/src/images/screenshot.PNG" width="400" align="right"/>
+
 -  [Houcinos](https://github.com/Houcinos)
 -  [Tahmina Rasoli](https://github.com/tahminarasoli)
 -  [Liubov](https://github.com/LiubovPlugar) 
