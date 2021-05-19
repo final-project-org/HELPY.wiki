@@ -5,7 +5,7 @@ Welcome to the fp-11-12-1 project wiki!
 <img src="https://github.com/final-project-org/HELPY/blob/master/client/src/images/logo.png" width="200px" />
 
 ## Project Description
-<img src="https://github.com/final-project-org/HELPY/blob/master/client/src/images/screenshot2.PNG" width="400" align="right"/>
+<img src="https://github.com/final-project-org/HELPY/blob/master/client/src/images/screenshot2.PNG" width="400" hight="350" align="right"/>
 
 You might think that going to do your groceries or shopping is easy and fun, but this task is a wish for many people. Vulnerable people such as old people, people with limited movement, sick people... are struggling every time to find someone to help them with this task. Moreover, the COVID-19 pandemic deepens this issue because of the many restrictions that are imposed on us.
 There is a crucial need to develop an app to help these people to find volunteers easier to help do their groceries and deliver them to their addresses. At the same time motivate volunteers to connect and provide this service for free.
