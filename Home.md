@@ -12,12 +12,9 @@ There is a crucial need to develop an app to help these people to find volunteer
 The App will be an intermediate or a link to connect vulnerable people who need to do their groceries with volunteers who are willing to help.
 You might be a volunteer today, but someone who needs volunteers tomorrow!
 
-<img src="https://github.com/final-project-org/HELPY/blob/master/client/src/images/screenshot.PNG" width="400" align="right"/>
 
 ## [Link to Figma](https://www.figma.com/file/rQv6eRpGwRurdwSHzI4E03/Final-Project?node-id=0%3A1) 
 ## Team members
-
-
 
 -  [Houcinos](https://github.com/Houcinos)
 -  [Tahmina Rasoli](https://github.com/tahminarasoli)
@@ -27,3 +24,6 @@ You might be a volunteer today, but someone who needs volunteers tomorrow!
 -  [Raoul](https://github.com/jraoul2002)
 -  [Krystyna](https://github.com/KrystynaMil)
 -  _coaches:_ Jeffrey Vandenbossche, Chris
+
+
+<img src="https://github.com/final-project-org/HELPY/blob/master/client/src/images/screenshot.PNG" width="400" align="right"/>
