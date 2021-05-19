@@ -5,3 +5,11 @@
 * UserApi
 * landing-page
 * AddingLoginAndRegister
+
+> - git branch `branch name`
+> - git checkout  `new branch name` 
+> - git add `relevent changes`
+> - git commit -m `'commit message'`
+> - git push origin `respective branch`
+> - create pull request in Github and ask for review.
+> - merge approved PR to `master`
