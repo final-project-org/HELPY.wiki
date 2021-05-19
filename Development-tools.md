@@ -35,3 +35,4 @@ Here are the technologies that will probably be use for our project:
 * Github discussions board
 * Project board
 * Dia
+* Macromedia Fireworks
