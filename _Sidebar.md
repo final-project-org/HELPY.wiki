@@ -1,6 +1,6 @@
 - [Home](https://github.com/final-project-org/HELPY/wiki)
 - [Branching Model](https://github.com/final-project-org/HELPY/wiki/Branching-model)
-- [ommunication Plan](https://github.com/final-project-org/HELPY/wiki/Communication-Plan)
+- [Communication Plan](https://github.com/final-project-org/HELPY/wiki/Communication-Plan)
 - [Database Connection](https://github.com/final-project-org/HELPY/wiki/Database-Connection)
 - [DBSchema](https://github.com/final-project-org/HELPY/wiki/DbSchema)
 - [Development Tools](https://github.com/final-project-org/HELPY/wiki/Development-tools)
