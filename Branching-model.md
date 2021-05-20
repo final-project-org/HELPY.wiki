@@ -5,6 +5,7 @@
 * UserApi
 * landing-page
 * AddingLoginAndRegister
+* backendHelp
 
 > - git branch `branch name`
 > - git checkout  `new branch name` 
