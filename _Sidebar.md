@@ -14,4 +14,5 @@
 - [Week 2 planning](https://github.com/final-project-org/HELPY/wiki/Week-2-Planning)
 - [Week 3 planning](https://github.com/final-project-org/HELPY/wiki/Week-3-planing)
 - [Week 4 planning](https://github.com/final-project-org/HELPY/wiki/Week-4-planing)
+- [Week 5 Planning](https://github.com/final-project-org/HELPY/wiki/Week-5-Planning)
 - [WireFrame](https://github.com/final-project-org/HELPY/wiki/WireFrame)
