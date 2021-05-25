@@ -4,6 +4,7 @@
 - [Database Connection](https://github.com/final-project-org/HELPY/wiki/Database-Connection)
 - [DBSchema](https://github.com/final-project-org/HELPY/wiki/DbSchema)
 - [Development Tools](https://github.com/final-project-org/HELPY/wiki/Development-tools)
+- [Explainery video](https://github.com/final-project-org/HELPY/wiki/explainery-video)
 - [Project constraints](https://github.com/final-project-org/HELPY/wiki/Project-constraints)
 - [Reading Materials](https://github.com/final-project-org/HELPY/wiki/Reading-Materials)
 - [Team Roles](https://github.com/final-project-org/HELPY/wiki/Team-Roles)
