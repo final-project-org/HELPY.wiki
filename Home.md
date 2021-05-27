@@ -2,7 +2,7 @@ Welcome to the fp-11-12-1 project wiki!
 
 
 ## Project Name: `Helpy` 
-<img src="https://github.com/final-project-org/HELPY/blob/master/client/src/images/logo.png" width="200px" />
+<img src="https://github.com/final-project-org/HELPY/blob/master/client/src/images/logo01.png" width="200px" />
 
 ## Project Description
 <img src="https://github.com/final-project-org/HELPY/blob/master/client/src/images/screenshot01.PNG" width="400" hight="350" align="right"/>
