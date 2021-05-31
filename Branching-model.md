@@ -9,7 +9,7 @@
 * helpFeatures
 * sendMail
 * separateHelp
-* AddingLoginAndRegister
+* LoginAndRegister
 
 > - git branch `branch name`
 > - git checkout  `new branch name` 
