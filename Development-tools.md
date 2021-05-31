@@ -8,6 +8,9 @@ Here are the technologies that will probably be used for our project:
 
 ### Front-End
 
+
+<img src="https://github.com/final-project-org/HELPY/blob/master/client/src/images/frontend.png" width="400px" align="right"/>
+
 * HTML 5
 * CSS 3
 * BootStrap 
