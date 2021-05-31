@@ -1,8 +1,10 @@
-Here are the technologies that will probably be use for our project:
+Here are the technologies that will probably be used for our project:
 
 ### UX/UI
-* Figma
-* Macromedia Fireworks
+<img src="https://github.com/final-project-org/HELPY/blob/master/client/src/images/design.png" width="100px" align="right"/>
+
+* Figma 
+* Macromedia Fireworks 
 
 ### Front-End
 
