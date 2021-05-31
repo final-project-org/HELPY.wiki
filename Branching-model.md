@@ -4,12 +4,12 @@
 * Navbar
 * UserApi
 * landing-page
-* AddingLoginAndRegister
 * backendHelp
 * form
 * helpFeatures
 * sendMail
 * separateHelp
+* AddingLoginAndRegister
 
 > - git branch `branch name`
 > - git checkout  `new branch name` 
